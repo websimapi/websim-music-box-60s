@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <link rel="stylesheet" href="style.css" />
+  <title>Music Box (60s)</title>
+</head>
+<body>
+  <main id="app">
+    <div class="box" id="musicBox" role="button" aria-label="Music box, tap to play or pause">
+      <svg class="ring" viewBox="0 0 120 120" width="120" height="120" aria-hidden="true">
+        <circle class="bg" cx="60" cy="60" r="54"></circle>
+        <circle class="progress" cx="60" cy="60" r="54" stroke-dasharray="339.292" stroke-dashoffset="339.292"></circle>
+      </svg>
+      <div class="center">
+        <div id="stateIcon" class="icon">▶</div>
+        <div id="timeLabel" class="time">00:00</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <div class="song-list" id="songList" role="radiogroup" aria-label="Choose song">
+        <!-- Buttons populated by JS -->
+      </div>
+      <div class="meta">
+        <div id="remaining" class="remaining">Remaining: 60s</div>
+        <button id="stopBtn" class="small">Reset</button>
+      </div>
+    </div>
+
+    <footer class="hint">Tap the music box to play / pause. Choose a song while paused to switch.</footer>
+  </main>
+
+  <script type="module" src="songs.js"></script>
+  <script type="module" src="main.js"></script>
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js/v8c78df7c7c0f484497ecbca7046644da1771523124516" integrity="sha512-8DS7rgIrAmghBFwoOTujcf6D9rXvH8xm8JQ1Ja01h9QX8EzXldiszufYa4IFfKdLUKTTrnSFXLDkUEOTrZQ8Qg==" data-cf-beacon='{"version":"2024.11.0","token":"4c6229722a6346bc8eb5cb0e5eae5d41","server_timing":{"name":{"cfCacheStatus":true,"cfEdge":true,"cfExtPri":true,"cfL4":true,"cfOrigin":true,"cfSpeedBrain":true},"location_startswith":null}}' crossorigin="anonymous"></script>
+</body>
+</html>
+
